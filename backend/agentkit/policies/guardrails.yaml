@@ -1,0 +1,21 @@
+version: 0.1
+allowed_tools:
+  - transcribe
+  - bluf_score
+  - miso_score
+  - ethics_check
+  - framework_pick
+  - memory_read
+  - memory_write
+  - card_publish
+safety:
+  ethics_gate: FALSE
+  max_nudge_words: 18
+  min_interval_seconds: 180
+ethics_rules:
+  disallowed_phrases:
+    # - "pressure them"
+    # - "manipulate"
+    # - "lie"
+    # - "guarantee outcomes"
+

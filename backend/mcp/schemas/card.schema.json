@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/schemas/card.schema.json",
+  "title": "Card",
+  "type": "object",
+  "properties": {
+    "wins": { "type": "array", "items": { "type": "string" } },
+    "misses": { "type": "array", "items": { "type": "string" } },
+    "drills": { "type": "array", "items": { "type": "string" } },
+    "framework_of_day": { "type": "string" }
+  },
+  "required": ["wins", "misses", "drills", "framework_of_day"]
+}
+

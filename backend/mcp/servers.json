@@ -1,0 +1,40 @@
+{
+  "servers": [
+    {
+      "name": "web",
+      "command": "mcp-web",
+      "args": [
+        "--allow",
+        "pressbooks.bccampus.ca",
+        "www.winwithoutpitching.com",
+        "www.recapped.io",
+        "sidecarcapitalpartners.com",
+        "www.falkrehkopf.com"
+      ],
+      "env": {}
+    },
+    {
+      "name": "filesystem-frameworks",
+      "command": "mcp-fs",
+      "args": ["--root", "./frameworks"],
+      "env": {}
+    },
+    {
+      "name": "filesystem-data",
+      "command": "mcp-fs",
+      "args": ["--root", "./data"],
+      "env": {}
+    },
+    {
+      "name": "qdrant",
+      "command": "mcp-qdrant",
+      "args": [
+        "--url",
+        "http://localhost:6333",
+        "--api-key",
+        "env:QDRANT_API_KEY"
+      ],
+      "env": {}
+    }
+  ]
+}

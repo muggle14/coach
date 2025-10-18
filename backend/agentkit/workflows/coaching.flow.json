@@ -1,0 +1,17 @@
+{
+  "version": "0.1",
+  "nodes": [
+    { "id": "listener", "type": "event_source", "label": "Realtime Listener" },
+    { "id": "detectors", "type": "processor", "label": "Detectors" },
+    { "id": "policy", "type": "gate", "label": "Policy/Ethics Gate" },
+    { "id": "nudge", "type": "sink", "label": "Nudge Emitter" },
+    { "id": "synth", "type": "batch", "label": "Nightly Synth" }
+  ],
+  "edges": [
+    { "from": "listener", "to": "detectors" },
+    { "from": "detectors", "to": "policy" },
+    { "from": "policy", "to": "nudge" },
+    { "from": "listener", "to": "synth" }
+  ]
+}
+

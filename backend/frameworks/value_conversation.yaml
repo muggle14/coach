@@ -1,0 +1,6 @@
+id: value_conversation
+steps: [desired_future_state, metrics_of_success, value_created, pricing_guidance]
+best_for: [pricing, scoping]
+ethics_notes: [informed consent, avoid coercion]
+citations:
+  - "https://www.winwithoutpitching.com/value-conversation-hack/"

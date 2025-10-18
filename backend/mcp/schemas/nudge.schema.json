@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/schemas/nudge.schema.json",
+  "title": "Nudge",
+  "type": "object",
+  "properties": {
+    "text": { "type": "string", "maxLength": 120 },
+    "score": { "type": "number", "minimum": 0, "maximum": 1 },
+    "labels": { "type": "array", "items": { "type": "string" } }
+  },
+  "required": ["text"]
+}
+
